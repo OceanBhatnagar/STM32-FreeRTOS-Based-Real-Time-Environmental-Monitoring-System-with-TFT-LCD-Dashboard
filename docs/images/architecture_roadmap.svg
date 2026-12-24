@@ -1,95 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="870" viewBox="0 0 1540 870">
-<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#20252B"/></marker></defs>
-<rect x="0.0" y="0.0" width="1540.0" height="870.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
-<text x="28.0" y="43.0" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="start" fill="#20252B">STM32 FreeRTOS Based Real Time Environmental Monitoring System with TFT LCD Dashboard</text>
-<text x="28.0" y="76.0" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="start" fill="#4D5660">System architecture and interfaces</text>
-<rect x="28.0" y="119.0" width="336.0" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
-<text x="196.0" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">Environmental inputs</text>
-<text x="41.0" y="348.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">Hardware</text>
-<rect x="42.0" y="357.0" width="150.0" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
-<text x="117.0" y="404.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">DHT11</text>
-<rect x="200.0" y="357.0" width="150.0" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
-<text x="275.0" y="404.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">BMP280</text>
-<rect x="42.0" y="447.0" width="150.0" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
-<text x="117.0" y="494.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">MQ135</text>
-<rect x="200.0" y="447.0" width="150.0" height="82.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
-<text x="275.0" y="494.0" font-family="Georgia, Times New Roman, serif" font-size="17.6" font-weight="normal" text-anchor="middle" fill="#20252B">Internal RTC</text>
-<rect x="410.0" y="119.0" width="336.0" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
-<text x="578.0" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">Acquisition drivers</text>
-<text x="423.0" y="243.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">System</text>
-<rect x="424.0" y="252.0" width="308.0" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
-<text x="578.0" y="299.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">BSP sensor interfaces</text>
-<text x="423.0" y="399.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">Drivers</text>
-<rect x="424.0" y="408.0" width="150.0" height="82.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
-<text x="499.0" y="444.8" font-family="Georgia, Times New Roman, serif" font-size="17.6" font-weight="normal" text-anchor="middle" fill="#20252B">DHT timing /</text>
-<text x="499.0" y="465.2" font-family="Georgia, Times New Roman, serif" font-size="17.6" font-weight="normal" text-anchor="middle" fill="#20252B">TIM11</text>
-<rect x="582.0" y="408.0" width="150.0" height="82.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
-<text x="657.0" y="455.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">BMP280 I²C2</text>
-<rect x="424.0" y="498.0" width="150.0" height="82.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
-<text x="499.0" y="545.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">MQ135 ADC1</text>
-<rect x="582.0" y="498.0" width="150.0" height="82.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
-<text x="657.0" y="545.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">RTC HAL</text>
-<rect x="410.0" y="636.0" width="336.0" height="65.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="578.0" y="676.0" font-family="Georgia, Times New Roman, serif" font-size="22.0" font-weight="normal" text-anchor="middle" fill="#20252B">STM32F410RB</text>
-<rect x="792.0" y="119.0" width="336.0" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
-<text x="960.0" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">FreeRTOS runtime</text>
-<text x="805.0" y="243.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">User apps</text>
-<rect x="806.0" y="252.0" width="308.0" height="82.0" fill="#B5E7B8" stroke="#737B83" stroke-width="1.4"/>
-<text x="960.0" y="299.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">Dashboard update</text>
-<text x="805.0" y="399.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">System</text>
-<rect x="806.0" y="408.0" width="150.0" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
-<text x="881.0" y="444.4" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">Task_DHT /</text>
-<text x="881.0" y="466.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">BMP</text>
-<rect x="964.0" y="408.0" width="150.0" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
-<text x="1039.0" y="444.8" font-family="Georgia, Times New Roman, serif" font-size="17.6" font-weight="normal" text-anchor="middle" fill="#20252B">Task_MQ135 /</text>
-<text x="1039.0" y="465.2" font-family="Georgia, Times New Roman, serif" font-size="17.6" font-weight="normal" text-anchor="middle" fill="#20252B">RTC</text>
-<rect x="806.0" y="498.0" width="150.0" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
-<text x="881.0" y="534.4" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">dataMutex ·</text>
-<text x="881.0" y="556.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">gData</text>
-<rect x="964.0" y="498.0" width="150.0" height="82.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
-<text x="1039.0" y="545.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">Task_LCD</text>
-<rect x="792.0" y="636.0" width="336.0" height="65.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="960.0" y="676.0" font-family="Georgia, Times New Roman, serif" font-size="22.0" font-weight="normal" text-anchor="middle" fill="#20252B">CMSIS-RTOS V2</text>
-<rect x="1174.0" y="119.0" width="336.0" height="582.0" fill="none" stroke="#343B43" stroke-width="1.7" stroke-dasharray="7 5"/>
-<text x="1342.0" y="151.8" font-family="Georgia, Times New Roman, serif" font-size="23.0" font-weight="bold" text-anchor="middle" fill="#20252B">Display</text>
-<text x="1187.0" y="288.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">User apps</text>
-<rect x="1188.0" y="297.0" width="150.0" height="82.0" fill="#B5E7B8" stroke="#737B83" stroke-width="1.4"/>
-<text x="1263.0" y="334.1" font-family="Georgia, Times New Roman, serif" font-size="16.2" font-weight="normal" text-anchor="middle" fill="#20252B">Changed-field</text>
-<text x="1263.0" y="352.9" font-family="Georgia, Times New Roman, serif" font-size="16.2" font-weight="normal" text-anchor="middle" fill="#20252B">redraw</text>
-<rect x="1346.0" y="297.0" width="150.0" height="82.0" fill="#B5E7B8" stroke="#737B83" stroke-width="1.4"/>
-<text x="1421.0" y="333.4" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">Status</text>
-<text x="1421.0" y="355.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">animation</text>
-<text x="1187.0" y="444.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#424B54">Drivers</text>
-<rect x="1188.0" y="453.0" width="308.0" height="82.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
-<text x="1342.0" y="500.5" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="middle" fill="#20252B">SPI1 / RGB666</text>
-<rect x="1174.0" y="636.0" width="336.0" height="65.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.5"/>
-<text x="1342.0" y="676.0" font-family="Georgia, Times New Roman, serif" font-size="22.0" font-weight="normal" text-anchor="middle" fill="#20252B">ILI9488 TFT</text>
-<path d="M364.0 405 H410.0" fill="none" stroke="#20252B" stroke-width="2.3" marker-end="url(#arr)"/>
-<circle cx="387.0" cy="385.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
-<text x="387.0" y="390.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">1</text>
-<path d="M746.0 405 H792.0" fill="none" stroke="#20252B" stroke-width="2.3" marker-end="url(#arr)"/>
-<circle cx="769.0" cy="385.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
-<text x="769.0" y="390.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">2</text>
-<path d="M1128.0 405 H1174.0" fill="none" stroke="#20252B" stroke-width="2.3" marker-end="url(#arr)"/>
-<circle cx="1151.0" cy="385.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
-<text x="1151.0" y="390.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">3</text>
-<text x="28.0" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="bold" text-anchor="start" fill="#20252B">Connections</text>
-<circle cx="190.0" cy="729.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
-<text x="190.0" y="734.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">1</text>
-<text x="209.0" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#20252B">GPIO / I²C / ADC</text>
-<circle cx="621.3" cy="729.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
-<text x="621.3" y="734.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">2</text>
-<text x="640.3" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#20252B">Mutex snapshot</text>
-<circle cx="1052.7" cy="729.0" r="11" fill="white" stroke="#20252B" stroke-width="1.4"/>
-<text x="1052.7" y="734.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#20252B">3</text>
-<text x="1071.7" y="735.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#20252B">SPI</text>
-<rect x="28.0" y="808.0" width="29.0" height="21.0" fill="#F9E8A5" stroke="#737B83" stroke-width="1.4"/>
-<text x="68.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">Hardware</text>
-<rect x="255.0" y="808.0" width="29.0" height="21.0" fill="#F8D0D2" stroke="#737B83" stroke-width="1.4"/>
-<text x="295.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">Drivers</text>
-<rect x="482.0" y="808.0" width="29.0" height="21.0" fill="#ADC9F4" stroke="#737B83" stroke-width="1.4"/>
-<text x="522.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">System</text>
-<rect x="709.0" y="808.0" width="29.0" height="21.0" fill="#B5E7B8" stroke="#737B83" stroke-width="1.4"/>
-<text x="749.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#20252B">User apps</text>
-<text x="1510.0" y="826.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="end" fill="#4D5660">System architecture</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1120" viewBox="0 0 1540 1120">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#202832"/></marker></defs>
+<rect width="1540" height="1120" fill="white"/>
+<text x="28.0" y="45.0" font-family="Georgia, Times New Roman, serif" font-size="24.7" font-weight="bold" text-anchor="start" fill="#202832">STM32 FreeRTOS Based Real Time Environmental Monitoring System with TFT LCD Dashboard</text>
+<text x="28.0" y="78.0" font-family="Georgia, Times New Roman, serif" font-size="21.0" font-weight="normal" text-anchor="start" fill="#52606D">System architecture  /  components, interfaces and control flow</text>
+<text x="1512.0" y="49.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="end" fill="#52606D">Architecture · Detailed</text>
+<rect x="28.0" y="120.0" width="336.5" height="884.0" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="196.2" y="153.0" font-family="Georgia, Times New Roman, serif" font-size="24.0" font-weight="bold" text-anchor="middle" fill="#202832">Environmental inputs</text>
+<text x="196.2" y="179.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="normal" text-anchor="middle" fill="#52606D">Components and interfaces</text>
+<text x="41.0" y="435.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">Hardware</text>
+<path d="M41.0 442.0 H351.5" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="41.0" y="465.0" width="151.2" height="86.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="116.6" y="493.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">DHT11</text>
+<text x="116.6" y="514.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Temperature /</text>
+<text x="116.6" y="535.2" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">humidity</text>
+<rect x="200.2" y="465.0" width="151.2" height="86.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="275.9" y="503.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">BMP280</text>
+<text x="275.9" y="524.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Pressure</text>
+<rect x="41.0" y="563.0" width="151.2" height="86.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="116.6" y="601.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">MQ135</text>
+<text x="116.6" y="622.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Gas ADC</text>
+<rect x="200.2" y="563.0" width="151.2" height="86.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="275.9" y="612.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Internal RTC</text>
+<rect x="41.0" y="661.0" width="151.2" height="86.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="116.6" y="699.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">RTC</text>
+<text x="116.6" y="720.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Internal clock</text>
+<rect x="410.5" y="120.0" width="336.5" height="884.0" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="578.8" y="153.0" font-family="Georgia, Times New Roman, serif" font-size="24.0" font-weight="bold" text-anchor="middle" fill="#202832">Acquisition drivers</text>
+<text x="578.8" y="179.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="normal" text-anchor="middle" fill="#52606D">Platform / assembly</text>
+<text x="423.5" y="266.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">System</text>
+<path d="M423.5 273.0 H734.0" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="423.5" y="296.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="499.1" y="334.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">BSP sensor</text>
+<text x="499.1" y="355.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">interfaces</text>
+<rect x="582.8" y="296.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="658.4" y="334.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">TIM11</text>
+<text x="658.4" y="355.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">1 µs timing</text>
+<text x="423.5" y="429.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">Drivers</text>
+<path d="M423.5 436.0 H734.0" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="423.5" y="459.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="499.1" y="497.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">DHT timing /</text>
+<text x="499.1" y="518.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">TIM11</text>
+<rect x="582.8" y="459.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="658.4" y="508.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">BMP280 I²C2</text>
+<rect x="423.5" y="557.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="499.1" y="606.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">MQ135 ADC1</text>
+<rect x="582.8" y="557.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="658.4" y="606.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">RTC HAL</text>
+<rect x="423.5" y="655.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="499.1" y="693.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">DHT11</text>
+<text x="499.1" y="714.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">GPIO PA8</text>
+<rect x="582.8" y="655.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="658.4" y="693.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">BMP280</text>
+<text x="658.4" y="714.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">I²C2 0x76</text>
+<rect x="423.5" y="753.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="499.1" y="791.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">MQ135</text>
+<text x="499.1" y="812.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">ADC1 IN0 PA0</text>
+<rect x="582.8" y="753.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="658.4" y="781.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">RTC</text>
+<text x="658.4" y="802.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">HAL time /</text>
+<text x="658.4" y="823.2" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">date</text>
+<rect x="410.5" y="909.0" width="336.5" height="78.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="578.8" y="954.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">STM32F410RB</text>
+<rect x="793.0" y="120.0" width="336.5" height="884.0" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="961.2" y="153.0" font-family="Georgia, Times New Roman, serif" font-size="24.0" font-weight="bold" text-anchor="middle" fill="#202832">FreeRTOS runtime</text>
+<text x="961.2" y="179.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="normal" text-anchor="middle" fill="#52606D">Platform / assembly</text>
+<text x="806.0" y="266.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">User apps</text>
+<path d="M806.0 273.0 H1116.5" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="806.0" y="296.0" width="151.2" height="86.0" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="881.6" y="334.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Dashboard</text>
+<text x="881.6" y="355.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">update</text>
+<rect x="965.2" y="296.0" width="151.2" height="86.0" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1040.9" y="324.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Change</text>
+<text x="1040.9" y="345.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">detection</text>
+<text x="1040.9" y="366.2" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Partial redraw</text>
+<text x="806.0" y="429.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">System</text>
+<path d="M806.0 436.0 H1116.5" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="806.0" y="459.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="881.6" y="508.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Task_DHT / BMP</text>
+<rect x="965.2" y="459.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1040.9" y="497.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Task_MQ135 /</text>
+<text x="1040.9" y="518.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">RTC</text>
+<rect x="806.0" y="557.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="881.6" y="595.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">dataMutex ·</text>
+<text x="881.6" y="616.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">gData</text>
+<rect x="965.2" y="557.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1040.9" y="595.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Task_LCD</text>
+<text x="1040.9" y="616.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">100 ms</text>
+<rect x="806.0" y="655.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="881.6" y="693.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Task_DHT</text>
+<text x="881.6" y="714.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">2000 ms</text>
+<rect x="965.2" y="655.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="1040.9" y="693.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Task_BMP</text>
+<text x="1040.9" y="714.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">1000 ms</text>
+<rect x="806.0" y="753.0" width="151.2" height="86.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="881.6" y="781.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Task_MQ135</text>
+<text x="881.6" y="802.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">10-sample</text>
+<text x="881.6" y="823.2" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">average</text>
+<rect x="793.0" y="909.0" width="336.5" height="78.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="961.2" y="954.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">CMSIS-RTOS V2</text>
+<rect x="1175.5" y="120.0" width="336.5" height="884.0" fill="white" stroke="#202832" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="1343.8" y="153.0" font-family="Georgia, Times New Roman, serif" font-size="24.0" font-weight="bold" text-anchor="middle" fill="#202832">Display</text>
+<text x="1343.8" y="179.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="normal" text-anchor="middle" fill="#52606D">Platform / assembly</text>
+<text x="1188.5" y="315.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">User apps</text>
+<path d="M1188.5 322.0 H1499.0" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="1188.5" y="345.0" width="151.2" height="86.0" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1264.1" y="383.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Changed-field</text>
+<text x="1264.1" y="404.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">redraw</text>
+<rect x="1347.8" y="345.0" width="151.2" height="86.0" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1423.4" y="383.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Status</text>
+<text x="1423.4" y="404.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">animation</text>
+<rect x="1188.5" y="443.0" width="151.2" height="86.0" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="1264.1" y="471.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Status bar</text>
+<text x="1264.1" y="492.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">Animated</text>
+<text x="1264.1" y="513.2" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">update</text>
+<text x="1188.5" y="576.0" font-family="Georgia, Times New Roman, serif" font-size="17.0" font-weight="bold" text-anchor="start" fill="#52606D">Drivers</text>
+<path d="M1188.5 583.0 H1499.0" stroke="#B9C2CB" stroke-width="1"/>
+<rect x="1188.5" y="606.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="1264.1" y="655.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">SPI1 / RGB666</text>
+<rect x="1347.8" y="606.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="1423.4" y="644.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">ILI9488</text>
+<text x="1423.4" y="665.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">320 × 480</text>
+<rect x="1188.5" y="704.0" width="151.2" height="86.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="1264.1" y="742.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">RGB666</text>
+<text x="1264.1" y="763.6" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">SPI1</text>
+<rect x="1175.5" y="909.0" width="336.5" height="78.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="1343.8" y="954.1" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="middle" fill="#202832">ILI9488 TFT</text>
+<path d="M364.5 520 H410.5" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<circle cx="387.5" cy="495.0" r="12" fill="white" stroke="#202832" stroke-width="1.4"/>
+<text x="387.5" y="500.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#202832">1</text>
+<path d="M747.0 520 H793.0" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<circle cx="770.0" cy="495.0" r="12" fill="white" stroke="#202832" stroke-width="1.4"/>
+<text x="770.0" y="500.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#202832">2</text>
+<path d="M1129.5 520 H1175.5" fill="none" stroke="#202832" stroke-width="2.2" marker-end="url(#arr)"/>
+<circle cx="1152.5" cy="495.0" r="12" fill="white" stroke="#202832" stroke-width="1.4"/>
+<text x="1152.5" y="500.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#202832">3</text>
+<text x="28.0" y="1035.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="bold" text-anchor="start" fill="#202832">Interfaces</text>
+<circle cx="175.0" cy="1029.0" r="12" fill="white" stroke="#202832" stroke-width="1.4"/>
+<text x="175.0" y="1034.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#202832">1</text>
+<text x="196.0" y="1035.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#202832">GPIO / I²C / ADC</text>
+<circle cx="615.0" cy="1029.0" r="12" fill="white" stroke="#202832" stroke-width="1.4"/>
+<text x="615.0" y="1034.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#202832">2</text>
+<text x="636.0" y="1035.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#202832">Mutex snapshot</text>
+<circle cx="1055.0" cy="1029.0" r="12" fill="white" stroke="#202832" stroke-width="1.4"/>
+<text x="1055.0" y="1034.0" font-family="Georgia, Times New Roman, serif" font-size="15.0" font-weight="bold" text-anchor="middle" fill="#202832">3</text>
+<text x="1076.0" y="1035.0" font-family="Georgia, Times New Roman, serif" font-size="19.0" font-weight="normal" text-anchor="start" fill="#202832">SPI</text>
+<text x="28.0" y="1064.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="bold" text-anchor="start" fill="#202832">Legend</text>
+<rect x="28.0" y="1075.0" width="29.0" height="20.0" fill="#F9E8A5" stroke="#687480" stroke-width="1.3"/>
+<text x="67.0" y="1092.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#202832">Hardware</text>
+<rect x="235.0" y="1075.0" width="29.0" height="20.0" fill="#F8D0D2" stroke="#687480" stroke-width="1.3"/>
+<text x="274.0" y="1092.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#202832">Drivers</text>
+<rect x="420.0" y="1075.0" width="29.0" height="20.0" fill="#ADC9F4" stroke="#687480" stroke-width="1.3"/>
+<text x="459.0" y="1092.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#202832">System</text>
+<rect x="610.0" y="1075.0" width="29.0" height="20.0" fill="#B5E7B8" stroke="#687480" stroke-width="1.3"/>
+<text x="649.0" y="1092.0" font-family="Georgia, Times New Roman, serif" font-size="20.0" font-weight="normal" text-anchor="start" fill="#202832">User apps</text>
+<text x="1512.0" y="1092.0" font-family="Georgia, Times New Roman, serif" font-size="18.0" font-weight="normal" text-anchor="end" fill="#52606D">System architecture</text>
 </svg>
